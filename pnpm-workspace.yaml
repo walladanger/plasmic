@@ -69,7 +69,7 @@ catalog:
   tsup: "^7.2.0"
   tsx: "^4.23.13"
   typescript: "5.2.2"
-  vite: "8.1.5"
+  vite: "8.1.7"
   vitest: "4.1.10"
 
 # Named catalogs cover the few packages that intentionally need two versions.
